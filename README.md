@@ -21,6 +21,6 @@ If you want to talk about any of the projects here, or just want food recommenda
 </p>
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=thalia-cs&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=thalia-cs&show_icons=true&theme=radical&hide_border=true" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalia-cs&layout=compact&theme=radical&hide_border=true" />
 </p>
